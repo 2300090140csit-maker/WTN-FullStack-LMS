@@ -1,0 +1,13 @@
+com\learnhub\assessment\repository\AssessmentRepositories$QuizAttemptRepository.class
+com\learnhub\assessment\controller\AssessmentController.class
+com\learnhub\assessment\entity\AssignmentSubmission.class
+com\learnhub\assessment\repository\AssessmentRepositories.class
+com\learnhub\assessment\repository\AssessmentRepositories$AssignmentRepository.class
+com\learnhub\assessment\entity\QuizAttempt.class
+com\learnhub\assessment\entity\Assignment.class
+com\learnhub\assessment\repository\AssessmentRepositories$SubmissionRepository.class
+com\learnhub\assessment\entity\Quiz.class
+com\learnhub\assessment\AssessmentServiceApplication.class
+com\learnhub\assessment\entity\Question.class
+com\learnhub\assessment\repository\AssessmentRepositories$QuizRepository.class
+com\learnhub\assessment\repository\AssessmentRepositories$QuestionRepository.class

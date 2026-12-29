@@ -1,0 +1,12 @@
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\controller\AuthController.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\exception\GlobalExceptionHandler.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\repository\RoleRepository.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\entity\Role.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\entity\User.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\security\JwtUtil.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\config\SecurityConfig.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\service\AuthService.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\config\DataSeeder.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\repository\UserRepository.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\AuthServiceApplication.java
+C:\Users\Naga Sai Gopal\.gemini\antigravity\scratch\learnhub\backend\auth-service\src\main\java\com\learnhub\auth\dto\AuthDtos.java

@@ -1,0 +1,6 @@
+com\learnhub\course\CourseServiceApplication.class
+com\learnhub\course\entity\Feedback.class
+com\learnhub\course\controller\CourseController.class
+com\learnhub\course\repository\CourseRepository.class
+com\learnhub\course\entity\Course.class
+com\learnhub\course\repository\FeedbackRepository.class

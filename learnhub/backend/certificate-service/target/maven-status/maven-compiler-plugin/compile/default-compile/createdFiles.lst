@@ -1,0 +1,4 @@
+com\learnhub\certificate\CertificateServiceApplication.class
+com\learnhub\certificate\controller\CertificateController.class
+com\learnhub\certificate\repository\CertificateRepository.class
+com\learnhub\certificate\entity\Certificate.class

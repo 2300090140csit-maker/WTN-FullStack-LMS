@@ -1,0 +1,4 @@
+com\learnhub\content\repository\CourseContentRepository.class
+com\learnhub\content\controller\ContentController.class
+com\learnhub\content\entity\CourseContent.class
+com\learnhub\content\ContentServiceApplication.class
